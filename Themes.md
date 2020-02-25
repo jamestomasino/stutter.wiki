@@ -28,24 +28,24 @@ Optionally, you can edit this page and add your theme below, with credits of cou
 
 ### Gameboy gameboy
 
-__by @morsecodemedia__
+__by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/gameboy.png]]
 
 ### Hacktoberfest hacktoberfest
 
-__by @morsecodemedia__
+__by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/hacktoberfest.png]]
 
 ### Skeletor skeletor
 
-__by @morsecodemedia__
+__by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/skeletor.png]]
 
 ### Terminal terminal
 
-__by @morsecodemedia__
+__by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/terminal.png]]
