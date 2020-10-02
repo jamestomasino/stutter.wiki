@@ -22,35 +22,35 @@ Optionally, you can edit this page and add your theme below, with credits of cou
 
 [[images/themes/default.png]]
 
-### Light light
+### Light
 
 [[images/themes/light.png]]
 
-### Gameboy gameboy
+### Gameboy
 
 __by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/gameboy.png]]
 
-### Hacktoberfest hacktoberfest
+### Hacktoberfest
 
 __by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/hacktoberfest.png]]
 
-### Skeletor skeletor
+### Skeletor
 
 __by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/skeletor.png]]
 
-### Terminal terminal
+### Terminal
 
 __by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/terminal.png]]
 
-### Solarized solarized
+### Solarized
 
 __by [@MineRobber9000](https://github.com/MineRobber9000)__
 
