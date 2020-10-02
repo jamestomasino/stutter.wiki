@@ -49,3 +49,9 @@ __by [@morsecodemedia](https://github.com/morsecodemedia)__
 __by [@morsecodemedia](https://github.com/morsecodemedia)__
 
 [[images/themes/terminal.png]]
+
+### Solarized solarized
+
+__by [@MineRobber9000](https://github.com/MineRobber9000)__
+
+[[images/themes/solarized.png]]
