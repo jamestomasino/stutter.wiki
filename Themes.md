@@ -55,3 +55,9 @@ __by [@morsecodemedia](https://github.com/morsecodemedia)__
 __by [@MineRobber9000](https://github.com/MineRobber9000)__
 
 [[images/themes/solarized.png]]
+
+### Nord
+
+__by [@aewens](https://github.com/aewens)__
+
+[[images/themes/nord.png]]
